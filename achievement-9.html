@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winner - Agent X AI Prompting | Nafisa Tabassum Nusrat</title>
+    <link rel="icon" type="image/x-icon" href="ntn_logo.png">
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        .details-hero {
+            padding: 120px 20px 60px;
+            text-align: center;
+        }
+        .details-img-wrap {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(199, 138, 109, 0.2);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        .details-img-wrap img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .details-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: left;
+        }
+        .details-title {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--text);
+        }
+        .details-desc {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-sub);
+            margin-bottom: 30px;
+        }
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            background: rgba(199, 138, 109, 0.1);
+            color: var(--a1);
+            border: 1px solid rgba(199, 138, 109, 0.3);
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .back-btn:hover {
+            background: rgba(199, 138, 109, 0.2);
+            color: var(--text);
+        }
+        .gallery-grid {
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+            gap: 20px;
+        }
+        .gallery-grid img {
+            width: 100%; 
+            height: 200px;
+            object-fit: cover;
+            
+            border-radius: 12px; 
+            border: 1px solid rgba(199, 138, 109,0.2);
+            transition: transform 0.3s ease;
+        }
+        .gallery-grid img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="dark-mode">
+    <div class="bg-grid"></div>
+    <div class="bg-glow glow-1"></div>
+
+    <!-- NAVBAR -->
+    <header id="navbar">
+        <div class="nav-inner">
+            <a href="index.html#achievements" class="logo" style="display: flex; align-items: center; gap: 10px;">
+                <span class="grad-text" style="font-family: 'Times New Roman MT', 'Times New Roman', Times, serif;"><strong>Nafisa Tabassum Nusrat</strong></span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html#hero">Home</a>
+                <a href="index.html#achievements">Back to Achievements</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="details-hero">
+        <div class="details-content">
+            <a href="index.html#achievements" class="back-btn" style="margin-bottom: 30px;">
+                &larr; Back to Portfolio
+            </a>
+            <h1 class="details-title">Winner - Agent X AI Prompting</h1>
+            
+            <div class="details-img-wrap">
+                <img src="image/agentx.jpg" alt="Winner - Agent X AI Prompting">
+            </div>
+
+            <p class="details-desc">
+                Ranked 29th nationwide among Top 50 prize winners (NetCom Learning & Microsoft). Competed among 50,000+ participants from 84 universities.
+            </p>
+           
+            
+            <h3 style="color: var(--a2); margin-top: 40px; margin-bottom: 20px;">Gallery</h3>
+            <div class="gallery-grid">
+                <img src="image/agentx1.jpg" alt="Gallery Image 1">
+                <img src="image/agentx2.jpg" alt="Gallery Image 2">
+                <img src="image/agentx.jpg" alt="Gallery Image 3">
+            </div>
+        </div>
+    </section>
+    <!-- Large gallery presentation + lightbox -->
+    <style>
+        .details-img-wrap {
+            max-width: none;
+            width: 100%;
+            cursor: zoom-in;
+        }
+
+        .details-img-wrap img {
+            transition: transform .5s ease;
+        }
+
+        .details-img-wrap:hover img {
+            transform: scale(1.02);
+        }
+
+        .gallery-grid {
+            width: 100%;
+            grid-template-columns: repeat(auto-fit, minmax(min(430px, 100%), 1fr));
+            gap: 18px;
+        }
+
+        .gallery-grid img {
+            height: auto;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+            border-radius: 14px;
+            cursor: zoom-in;
+            transition: transform .35s ease, border-color .25s, box-shadow .35s;
+        }
+
+        .gallery-grid img:hover {
+            transform: scale(1.02);
+            border-color: rgba(199, 138, 109, .55);
+            box-shadow: 0 14px 40px rgba(199, 138, 109, .18);
+        }
+
+        @media (max-width: 760px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+        }
+
+        .ntn-lb {
+            position: fixed;
+            inset: 0;
+            z-index: 4000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 4vh 4vw;
+            background: rgba(18, 15, 13, .93);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+        }
+
+        .ntn-lb.open {
+            display: flex;
+        }
+
+        .ntn-lb img {
+            max-width: 92vw;
+            max-height: 86vh;
+            width: auto;
+            height: auto;
+            border-radius: 12px;
+            border: 1px solid rgba(199, 138, 109, .35);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, .5);
+        }
+
+        .ntn-lb-btn,
+        .ntn-lb-nav {
+            position: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: #fff;
+            cursor: pointer;
+            transition: background .25s, border-color .25s;
+        }
+
+        .ntn-lb-btn {
+            top: 24px;
+            right: 24px;
+            width: 42px;
+            height: 42px;
+            border: 1px solid rgba(255, 255, 255, .25);
+            background: rgba(255, 255, 255, .08);
+            font-size: 1rem;
+        }
+
+        .ntn-lb-btn:hover {
+            background: rgba(199, 138, 109, .35);
+            border-color: rgba(199, 138, 109, .6);
+        }
+
+        .ntn-lb-nav {
+            top: 50%;
+            transform: translateY(-50%);
+            width: 44px;
+            height: 44px;
+            border: 1px solid rgba(199, 138, 109, .45);
+            background: rgba(199, 138, 109, .18);
+            font-size: 1.1rem;
+        }
+
+        .ntn-lb-nav:hover {
+            background: rgba(199, 138, 109, .4);
+        }
+
+        .ntn-lb-prev {
+            left: 18px;
+        }
+
+        .ntn-lb-next {
+            right: 18px;
+        }
+
+        @media (max-width: 600px) {
+            .ntn-lb-nav {
+                width: 38px;
+                height: 38px;
+            }
+
+            .ntn-lb-prev {
+                left: 8px;
+            }
+
+            .ntn-lb-next {
+                right: 8px;
+            }
+        }
+    </style>
+    <script>
+        (function () {
+            'use strict';
+            var imgs = Array.prototype.slice.call(document.querySelectorAll('.details-img-wrap img, .gallery-grid img'));
+            if (!imgs.length) return;
+            var lb = document.createElement('div');
+            lb.className = 'ntn-lb';
+            lb.setAttribute('role', 'dialog');
+            lb.setAttribute('aria-label', 'Image viewer');
+            lb.innerHTML = '<img alt="">' +
+                '<button type="button" class="ntn-lb-btn" aria-label="Close">&#10005;</button>' +
+                '<button type="button" class="ntn-lb-nav ntn-lb-prev" aria-label="Previous image">&#10094;</button>' +
+                '<button type="button" class="ntn-lb-nav ntn-lb-next" aria-label="Next image">&#10095;</button>';
+            document.body.appendChild(lb);
+            var pic = lb.querySelector('img');
+            var idx = 0;
+            if (imgs.length < 2) {
+                lb.querySelector('.ntn-lb-prev').style.display = 'none';
+                lb.querySelector('.ntn-lb-next').style.display = 'none';
+            }
+            function show(i) {
+                idx = (i + imgs.length) % imgs.length;
+                pic.src = imgs[idx].src;
+                pic.alt = imgs[idx].alt || '';
+                lb.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            }
+            function close() {
+                lb.classList.remove('open');
+                document.body.style.overflow = '';
+            }
+            imgs.forEach(function (im, i) {
+                im.addEventListener('click', function () { show(i); });
+            });
+            lb.querySelector('.ntn-lb-btn').addEventListener('click', close);
+            lb.querySelector('.ntn-lb-prev').addEventListener('click', function (e) { e.stopPropagation(); show(idx - 1); });
+            lb.querySelector('.ntn-lb-next').addEventListener('click', function (e) { e.stopPropagation(); show(idx + 1); });
+            lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+            document.addEventListener('keydown', function (e) {
+                if (!lb.classList.contains('open')) return;
+                if (e.key === 'Escape') close();
+                if (e.key === 'ArrowLeft') show(idx - 1);
+                if (e.key === 'ArrowRight') show(idx + 1);
+            });
+        })();
+    </script>
+
+    <!-- Editorial typography (ntn-typo) -->
+    <style>
+        .details-hero {
+            padding: 150px 24px 90px;
+        }
+
+        .details-content {
+            max-width: 1000px;
+        }
+
+        .details-title {
+            font-family: 'Times New Roman MT', 'Times New Roman', Times, serif;
+            font-size: clamp(2.3rem, 5.5vw, 3.8rem);
+            font-weight: 700;
+            line-height: 1.12;
+            letter-spacing: .01em;
+            margin-bottom: 30px;
+        }
+
+        .details-desc {
+            font-size: clamp(1.05rem, 1.5vw, 1.24rem);
+            line-height: 2;
+            font-weight: 400;
+            margin-bottom: 34px;
+        }
+
+        .details-desc strong {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .details-content h3 {
+            font-family: 'Times New Roman MT', 'Times New Roman', Times, serif;
+            font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+            font-weight: 700;
+            letter-spacing: .03em;
+            margin-top: 60px !important;
+            margin-bottom: 28px !important;
+        }
+
+        .details-img-wrap {
+            margin-top: 10px;
+            margin-bottom: 52px;
+        }
+
+        .back-btn {
+            font-size: 1rem;
+            padding: 14px 30px;
+            border-radius: 10px;
+            letter-spacing: .01em;
+        }
+
+        #navbar .nav-links a {
+            font-size: 1rem;
+        }
+
+        #navbar .logo span {
+            font-size: 1.15rem;
+        }
+
+        @media (max-width: 600px) {
+            .details-hero {
+                padding: 120px 18px 60px;
+            }
+
+            .details-desc {
+                line-height: 1.85;
+                margin-bottom: 26px;
+            }
+
+            .details-content h3 {
+                margin-top: 44px !important;
+            }
+        }
+    </style>
+
+</body>
+</html>
